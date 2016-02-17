@@ -1,3 +1,18 @@
+# Support for attachments via IMessageChannel.
+
+We should at least support sending attachments via the default ISmtpChannel. This would be a non-breaking change, hence good for 1.9.x
+
+# More alternates for Layout Elements.
+
+The only usable shape alternate for e.g. Projection Element is Elements.Projection.Detail which you can use to override all instances of the element. Now you can combine this with URL alternates, but you're out of luck if you want to override the shape template of multiple elements on the same page.
+
+Apart from introducing some explicit technical name property for all elements (like it is for widgets) we could generate alternates bases on the HTML ID and class names of an element.
+
+# WebApi.
+Make a WebApi Controller in Orchard module and register api route with Routeattribute?
+
+Can i make WebApi Controller in Orchard module and register api route with Routeattribute?
+
 # New out-of-box default theme
 
 As discussed in weekly meeting 2016-02-09, I'd like to try and drive the efforts towards a new default theme for Orchard. I thought the first step should be laying down a set of design goals and requirements, so I've been doing some background thinking this weekend and here is a summary of what I'd like to accomplish.
