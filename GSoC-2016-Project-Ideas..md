@@ -9,9 +9,13 @@ The only usable shape alternate for e.g. Projection Element is Elements.Projecti
 Apart from introducing some explicit technical name property for all elements (like it is for widgets) we could generate alternates bases on the HTML ID and class names of an element.
 
 # WebApi.
-Make a WebApi Controller in Orchard module and register api route with Routeattribute?
+Make a WebApi Controller in Orchard module and register api route with Routeattribute
 
-Can i make WebApi Controller in Orchard module and register api route with Routeattribute?
+# Refactor Extension Harvest to use Streams.
+
+# Modules/Themes organization.
+
+We'd keep the current folders, Themes and Modules, but would not make an assumption on what they contain, and also have these folder only because they are defined in the configuration so that people can put everything in Extensions if they want. The manifest name would make the distinction: theme.json and module.json as they might have different schemas.
 
 # New out-of-box default theme
 
